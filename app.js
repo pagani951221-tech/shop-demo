@@ -199,7 +199,7 @@ function route(first){
   main.classList.remove('in');void main.offsetWidth;main.classList.add('in');
   if(first!==true){scrollTo(0,at==='home'?listY:0);$('h1',main).focus({preventScroll:true})}
 }
-$('#end .btn').onclick=()=>$('#end').close();
+$('#end button').onclick=()=>$('#end').close();
 $('.logo').innerHTML=`摺${digits('日')}手帕`;$('.logo').onclick=()=>{listY=0;scrollTo(0,0)};
 // 有些預覽視窗不認 # 連結，統一由這裡換頁
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey){e.preventDefault();location.hash=a.getAttribute('href')}});

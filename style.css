@@ -195,6 +195,7 @@ dialog[open]{animation:pop .45s var(--ease)}
 @keyframes pop{from{transform:translateY(28px) rotate(-1.2deg);opacity:0}}
 dialog::backdrop{background:rgb(16 26 24/.62)}
 dialog h2{font-size:32px;padding-right:20px}dialog p{margin:14px 0 24px}dialog .btn{--f:12px;width:100%}
+dialog .back{width:100%;justify-content:center;margin-top:8px;padding:0;border:0;background:none;color:inherit;font-family:inherit;font-size:18px;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;cursor:pointer}
 
 footer{position:relative;background:#EFDAAA;overflow:hidden}
 footer img{width:100%;margin-top:-8%}
@@ -202,6 +203,7 @@ footer div{padding:44px var(--pad) 0;position:relative;z-index:1}
 footer{display:flex;flex-direction:column}footer img{order:2}
 footer .big{font-weight:900;font-size:clamp(52px,17vw,190px);line-height:1.05;margin-bottom:16px}
 footer p{max-width:30em}footer .big{max-width:none}footer p+p+p{margin-top:8px;font-weight:700}
+footer .maker{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:center;margin-top:18px!important}footer .maker .back{min-height:56px}
 
 @media(min-width:900px){
   :root{--pad:clamp(32px,3.6vw,64px);--sh:clamp(600px,calc(100svh - 96px),1100px)}
